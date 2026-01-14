@@ -1,0 +1,1735 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Billy Couverture – Couvreur à Cirières (79140)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Billy Couverture à Cirières (79140) : travaux de toiture, couverture, peinture de façade, nettoyage et démoussage de toit. Déplacement et devis gratuits."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg-main: #f4f6fb;
+      --bg-card: #ffffff;
+      --bg-accent: #edc6ad;
+      --bg-dark: #121826;
+      --primary: #ff6a2b;
+      --primary-soft: rgba(255, 106, 43, 0.18);
+      --accent: #ff9a62;
+      --text-main: #101827;
+      --text-muted: #6b7280;
+      --border-soft: #e5e7eb;
+      --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.12);
+      --radius-lg: 32px;
+      --radius-md: 20px;
+      --radius-pill: 999px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      background: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .page-wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    main {
+      flex: 1;
+    }
+
+    section {
+      margin: 72px 0;
+    }
+
+    /* ================= HEADER GLOBAL ================= */
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #ffffff;
+      border-bottom: 1px solid rgba(148,163,184,0.25);
+    }
+
+    .header-top {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-logo {
+      width: 72px;
+      height: 72px;
+      display: block;
+      object-fit: contain;
+      background: none;
+      box-shadow: none;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: #6b7280;
+    }
+
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .nav-link {
+      font-size: 14px;
+      color: #4b5563;
+      font-weight: 500;
+      position: relative;
+      white-space: nowrap;
+    }
+
+    .nav-link.active {
+      color: #0f172a;
+    }
+
+    .nav-link.active::after {
+      content:"";
+      width: 22px;
+      height: 2px;
+      background: var(--primary);
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      border-radius: 99px;
+    }
+
+    .badge-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      font-size: 13px;
+      border-radius: var(--radius-pill);
+      background: #ffffff;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      color: #0f172a;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.7),
+                  0 18px 45px rgba(15, 23, 42, 0.18);
+      cursor: pointer;
+      white-space: nowrap;
+      font-weight: 600;
+    }
+
+    .btn-primary {
+      padding: 10px 22px;
+      border-radius: var(--radius-pill);
+      border: none;
+      background: linear-gradient(135deg, var(--primary), #ff8533);
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+      box-shadow: 0 14px 30px rgba(255, 106, 43, 0.45);
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease,
+        filter 0.15s ease;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.03);
+      box-shadow: 0 20px 40px rgba(255, 106, 43, 0.55);
+    }
+
+    /* ===== BARRE DE SERVICES SOUS LE HEADER ===== */
+
+    .header-services-wrapper {
+      border-top: 1px solid rgba(148,163,184,0.2);
+      background: #ffffff;
+    }
+
+    .header-services {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 8px 24px 10px;
+      display: flex;
+      flex-wrap: wrap; /* passe automatiquement sur 2 lignes */
+      gap: 8px 26px;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .service-link {
+      position: relative;
+      font-weight: 600;
+      color: #6b7280;
+      white-space: nowrap;
+    }
+
+    .service-link:hover {
+      color: #111827;
+    }
+
+    .service-link.active {
+      color: #111827;
+    }
+
+    .service-link.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 2px;
+      border-radius: 999px;
+      background: var(--primary);
+    }
+
+    /* ===== BURGER (MOBILE) ===== */
+
+    .burger-btn {
+      width: 40px;
+      height: 40px;
+      background: var(--primary);
+      border-radius: 50%;
+      border: none;
+      padding: 10px;
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+
+    .burger-btn span {
+      height: 2px;
+      background: #fff;
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .mobile-menu {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+      backdrop-filter: blur(6px);
+      display: none;
+      justify-content: center;
+      padding: 20px;
+      z-index: 200;
+    }
+
+    .mobile-menu-inner {
+      background: #fff;
+      width: 94%;
+      max-width: 380px;
+      padding: 28px 26px;
+      border-radius: 26px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+      animation: slideDown .25s ease-out;
+      position: relative;
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-10px); opacity: 0; }
+      to   { transform: translateY(0);     opacity: 1; }
+    }
+
+    .close-mobile {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      font-size: 22px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    .mobile-brand {
+      margin-bottom: 10px;
+    }
+
+    .mobile-nav {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .mobile-link {
+      font-size: 16px;
+      font-weight: 500;
+      color: #0f172a;
+    }
+
+    .mobile-link.active {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      color: var(--primary);
+    }
+
+    .mobile-nav-title {
+      margin-top: 16px;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #9ca3af;
+    }
+
+    .mobile-phone {
+      margin-top: 24px;
+      width: 100%;
+      justify-content: center;
+    }
+
+    .mobile-btn {
+      width: 100%;
+      margin-top: 14px;
+    }
+
+    /* ================= HERO ================= */
+
+    .hero {
+      position: relative;
+      color: #fff;
+      padding-top: 32px;
+      margin-top: 0;
+      border-radius: 0;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url("https://ars-toiture.fr/wp-content/uploads/2025/01/couvreur-sur-toiture.jpg")
+        center/cover no-repeat;
+      filter: brightness(0.5);
+      transform: scale(1.02);
+    }
+
+    .hero-overlay {
+      position: relative;
+      padding: 72px 24px 88px;
+    }
+
+    .hero-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+      gap: 40px;
+      align-items: flex-start;
+    }
+
+    .hero-content {
+      max-width: 640px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      font-size: 12px;
+      margin-bottom: 18px;
+      box-shadow: 0 14px 40px rgba(15, 23, 42, 0.9);
+      gap: 10px;
+      color: #ffffff; /* texte blanc dans la bulle bleu marine */
+    }
+
+    .hero-title {
+      font-size: 38px;
+      line-height: 1.08;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+
+    .hero-subtitle {
+      font-size: 15px;
+      color: rgba(241, 245, 249, 0.92);
+      margin-bottom: 26px;
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .btn-ghost {
+      padding: 10px 22px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      color: #f9fafb;
+      font-weight: 500;
+      font-size: 14px;
+      box-shadow: 0 14px 35px rgba(15, 23, 42, 0.7);
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(15, 23, 42, 0.9);
+      transform: translateY(-1px);
+    }
+
+    .hero-note {
+      font-size: 13px;
+      color: rgba(226, 232, 240, 0.95);
+    }
+
+    .hero-form-card {
+      background: rgba(255, 255, 255, 0.97);
+      border-radius: 26px;
+      padding: 24px 22px 22px;
+      box-shadow: 0 22px 60px rgba(15, 23, 42, 0.65);
+      color: #0f172a;
+      max-width: 360px;
+      margin-left: auto;
+    }
+
+    .hero-form-card h2 {
+      font-size: 18px;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .hero-form-card p {
+      font-size: 13px;
+      color: #6b7280;
+      margin-bottom: 16px;
+    }
+
+    .hero-form-group {
+      margin-bottom: 10px;
+    }
+
+    .hero-form-input,
+    .hero-form-textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 14px;
+      border: 1px solid #e5e7eb;
+      background: #f9fafb;
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .hero-form-textarea {
+      resize: vertical;
+      min-height: 90px;
+    }
+
+    .hero-form-input:focus,
+    .hero-form-textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 1px var(--primary-soft);
+      background: #ffffff;
+    }
+
+    .hero-form-submit {
+      margin-top: 8px;
+      width: 100%;
+      border: none;
+      border-radius: 999px;
+      padding: 12px 18px;
+      background: linear-gradient(135deg, var(--primary), #ff8533);
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      box-shadow: 0 16px 40px rgba(255, 106, 43, 0.6);
+    }
+
+    .hero-form-submit:hover {
+      filter: brightness(1.03);
+      box-shadow: 0 20px 48px rgba(255, 106, 43, 0.7);
+    }
+
+    /* ================= ABOUT ================= */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 32px;
+      align-items: center;
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .about-text h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .about-text p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .about-text p:last-of-type {
+      margin-bottom: 18px;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 22px;
+      border-radius: var(--radius-pill);
+      border: none;
+      background: #ffffff;
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 14px;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      cursor: pointer;
+      transition: box-shadow 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 16px 36px rgba(15, 23, 42, 0.16);
+    }
+
+    .about-image-wrapper {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .about-image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* ================= SERVICES ================= */
+
+    .section-shell {
+      background: var(--bg-accent);
+      border-radius: var(--radius-lg);
+      padding: 40px 32px 40px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      background: #ffffff;
+      font-size: 12px;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .section-shell h2 {
+      font-size: 22px;
+      margin-bottom: 4px;
+      color: var(--text-main);
+    }
+
+    .section-shell > p {
+      font-size: 14px;
+      color: var(--text-main);
+      max-width: 640px;
+      margin-bottom: 26px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: #ffffff;
+      border-radius: var(--radius-md);
+      padding: 20px 20px 18px;
+      box-shadow: 0 16px 35px rgba(15, 23, 42, 0.18);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+    }
+
+    .service-pill {
+      display: inline-flex;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 106, 43, 0.06);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .service-card h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .service-card ul {
+      list-style: disc;
+      padding-left: 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .service-card li + li {
+      margin-top: 3px;
+    }
+
+    /* ================= DEMARCHES ================= */
+
+    .demarches-section {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .demarches-bg {
+      position: absolute;
+      inset: 0;
+      background: url("https://ars-toiture.fr/wp-content/uploads/2025/01/couvreur-sur-toiture.jpg")
+        center/cover no-repeat;
+      filter: brightness(0.7);
+    }
+
+    .demarches-inner {
+      position: relative;
+      padding: 50px 32px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .demarches-card {
+      max-width: 760px;
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: var(--radius-lg);
+      padding: 24px 26px 22px;
+      box-shadow: 0 24px 50px rgba(15, 23, 42, 0.45);
+      color: #000;
+    }
+
+    .demarches-card h2 {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .demarches-card p {
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .demarches-card ul {
+      padding-left: 18px;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    .demarches-card li + li {
+      margin-top: 2px;
+    }
+
+    /* ================= REALISATIONS ================= */
+
+    .realisations-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      gap: 16px;
+    }
+
+    .realisations-header h2 {
+      font-size: 22px;
+    }
+
+    .realisations-header p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .realisations-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .realisations-item {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 16px 35px rgba(15, 23, 42, 0.18);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      background: #000;
+      position: relative;
+    }
+
+    .realisations-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.02);
+      transition: transform 0.2s ease, opacity 0.2s ease;
+      opacity: 0.95;
+    }
+
+    .realisations-item:hover img {
+      transform: scale(1.05);
+      opacity: 1;
+    }
+
+    /* ================= AVIS ================= */
+
+    .reviews-section {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 34px 32px 30px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .reviews-header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .reviews-header h2 {
+      font-size: 22px;
+      margin-bottom: 4px;
+    }
+
+    .reviews-header p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .reviews-layout {
+      display: grid;
+      grid-template-columns: 0.9fr 2fr;
+      gap: 26px;
+      align-items: flex-start;
+    }
+
+    .reviews-score {
+      border-radius: var(--radius-md);
+      background: #fbfbff;
+      padding: 20px 18px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.1);
+    }
+
+    .reviews-score h3 {
+      font-size: 14px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #9ca3af;
+      margin-bottom: 4px;
+    }
+
+    .reviews-score .score-value {
+      font-size: 26px;
+      font-weight: 700;
+    }
+
+    .stars {
+      color: #f59e0b;
+      margin: 4px 0;
+      font-size: 18px;
+    }
+
+    .reviews-score p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .reviews-score img {
+      width: 54px;
+      height: 54px;
+      margin-top: 10px;
+    }
+
+    .reviews-cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .review-card {
+      background: #ffffff;
+      border-radius: var(--radius-md);
+      padding: 18px 16px 16px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      box-shadow: 0 16px 36px rgba(15, 23, 42, 0.16);
+      font-size: 13px;
+    }
+
+    .review-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .review-user {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .review-avatar {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: #e5e7eb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    .review-name {
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    .review-date {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .review-stars {
+      font-size: 14px;
+      color: #f59e0b;
+    }
+
+    .review-text {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .reviews-cta {
+      margin-top: 18px;
+      text-align: center;
+    }
+
+    .btn-google {
+      padding: 9px 20px;
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--primary);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: none;
+      box-shadow: 0 16px 36px rgba(255, 106, 43, 0.5);
+      cursor: pointer;
+    }
+
+    .btn-google img {
+      width: 20px;
+      height: 20px;
+    }
+
+    /* ================= MAP + FOOTER ================= */
+
+    .map-section {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+    }
+
+    .map-section iframe {
+      border: 0;
+      width: 100%;
+      height: 320px;
+      display: block;
+    }
+
+    footer {
+      margin-top: 32px;
+      background: #111827;
+      color: #e5e7eb;
+    }
+
+    .footer-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 26px 24px 22px;
+      display: flex;
+      justify-content: space-between;
+      gap: 32px;
+      font-size: 13px;
+      flex-wrap: wrap;
+    }
+
+    .footer-col h3 {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .footer-col p {
+      color: #9ca3af;
+    }
+
+    .footer-list {
+      list-style: none;
+    }
+
+    .footer-list li + li {
+      margin-top: 4px;
+    }
+
+    .footer-phone a {
+      font-weight: 600;
+      color: #f9fafb;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(55, 65, 81, 0.9);
+      padding: 10px 24px 12px;
+      font-size: 12px;
+      color: #6b7280;
+      text-align: center;
+    }
+
+    /* ================= FLOATING BUTTONS ================= */
+
+    .badge-google-floating {
+      position: fixed;
+      left: 22px;
+      bottom: 22px;
+      z-index: 40;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: var(--radius-pill);
+      background: #ffffff;
+      border: 1px solid rgba(148, 163, 184, 0.55);
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.25);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .badge-google-floating img {
+      width: 22px;
+      height: 22px;
+    }
+
+    .badge-google-floating span {
+      color: #111827;
+    }
+
+    .whatsapp-floating {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 40;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      background: #22c55e;
+      box-shadow: 0 20px 40px rgba(16, 185, 129, 0.7);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .whatsapp-floating img {
+      width: 20px;
+      height: 20px;
+      filter: invert(1);
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media (max-width: 960px) {
+      .nav-desktop {
+        display: none;
+      }
+      .burger-btn {
+        display: flex;
+      }
+
+      .header-top {
+        padding: 10px 16px;
+      }
+
+      /* on enlève la barre de services en mobile */
+      .header-services-wrapper {
+        display: none;
+      }
+
+      .hero-overlay {
+        padding: 56px 24px 64px;
+      }
+
+      .hero-layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-form-card {
+        margin: 28px 0 0;
+        max-width: 100%;
+      }
+
+      .about-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .services-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .realisations-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .reviews-layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .reviews-cards {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      body {
+        background: #ffffff;
+      }
+
+      .hero-bg {
+        display: none;
+      }
+
+      .hero {
+        background: #ffffff;
+        color: #0f172a;
+      }
+
+      .hero-title {
+        font-size: 30px;
+      }
+
+      .hero-subtitle,
+      .hero-note {
+        color: #4b5563;
+      }
+
+      .realisations-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .badge-google-floating,
+      .whatsapp-floating {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- ================ HEADER COMPLET ================ -->
+    <header class="header">
+      <div class="header-top">
+        <div class="brand">
+          <img class="brand-logo" src="https://cdn.prod.website-files.com/693834d8ec22caf2058b0f31/69397f1052928140773024f9_ChatGPT%20Image%2010%20de%CC%81c.%202025%2C%2015_08_03.png" alt="Logo Billy Couverture">
+          <div class="brand-text">
+            <span class="brand-title">BILLY COUVERTURE</span>
+            <span class="brand-sub">Cirières et alentours</span>
+          </div>
+        </div>
+
+        <!-- NAV DESKTOP : ACCUEIL + CONTACT + BOUTONS -->
+        <nav class="nav-desktop">
+          <a href="index.html" class="nav-link active">Accueil</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+
+          <a href="tel:0668498069" class="badge-phone">
+            Devis rapide
+          </a>
+
+          <a href="tel:0668498069" class="btn-primary">
+            Demander un devis
+          </a>
+        </nav>
+
+        <!-- BURGER MOBILE -->
+        <button class="burger-btn" id="burgerBtn">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <!-- BARRE DE SERVICES SOUS LE HEADER (desktop uniquement grâce au media query) -->
+      <div class="header-services-wrapper">
+        <div class="header-services">
+          <a href="nettoyage-et-traitement-hydrofuge-de-toiture.html" class="service-link">
+            Nettoyage & traitement hydrofuge
+          </a>
+          <a href="peinture-et-ravalement-murs-exterieurs.html" class="service-link">
+            Peinture et ravalement murs extérieurs
+          </a>
+          <a href="recherche-de-fuite-de-toiture.html" class="service-link">
+            Recherche de fuite de toiture
+          </a>
+          <a href="reparation-de-cheminee.html" class="service-link">
+            Réparation de cheminée
+          </a>
+          <a href="ramonage-de-cheminee-par-le-toit.html" class="service-link">
+            Ramonage de cheminée par le toit
+          </a>
+        </div>
+      </div>
+
+      <!-- MENU MOBILE -->
+      <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+          <button class="close-mobile" id="closeMobile">✕</button>
+
+          <div class="brand mobile-brand">
+            <img class="brand-logo" src="https://cdn.prod.website-files.com/693834d8ec22caf2058b0f31/69397f1052928140773024f9_ChatGPT%20Image%2010%20de%CC%81c.%202025%2C%2015_08_03.png" alt="Logo Billy Couverture">
+            <div class="brand-text">
+              <span class="brand-title">BILLY COUVERTURE</span>
+              <span class="brand-sub">Cirières et alentours</span>
+            </div>
+          </div>
+
+          <nav class="mobile-nav">
+            <a href="index.html" class="mobile-link active">Accueil</a>
+            <a href="contact.html" class="mobile-link">Contact</a>
+
+            <div class="mobile-nav-title">Nos services</div>
+            <a href="nettoyage-et-traitement-hydrofuge-de-toiture.html" class="mobile-link">
+              Nettoyage & traitement hydrofuge
+            </a>
+            <a href="peinture-et-ravalement-murs-exterieurs.html" class="mobile-link">
+              Peinture et ravalement murs extérieurs
+            </a>
+            <a href="recherche-de-fuite-de-toiture.html" class="mobile-link">
+              Recherche de fuite de toiture
+            </a>
+            <a href="reparation-de-cheminee.html" class="mobile-link">
+              Réparation de cheminée
+            </a>
+            <a href="ramonage-de-cheminee-par-le-toit.html" class="mobile-link">
+              Ramonage de cheminée par le toit
+            </a>
+          </nav>
+
+          <a href="tel:0668498069" class="badge-phone mobile-phone">
+            Devis rapide
+          </a>
+
+          <a href="tel:0668498069" class="btn-primary mobile-btn">
+            Demander un devis
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+    <main>
+
+      <!-- HERO + FORMULAIRE -->
+      <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-overlay">
+          <div class="hero-layout">
+
+            <div class="hero-content">
+              <div class="hero-eyebrow">
+                <span>Artisan couvreur à Cirières (79140)</span>
+                <span>Travaux de toiture, peinture et nettoyage</span>
+              </div>
+
+              <h1 class="hero-title">
+                Couvreur à Cirières 79<br />
+                Toiture, peinture et<br />
+                nettoyage de toit
+              </h1>
+
+              <p class="hero-subtitle">
+                Rénovation et réparation de toitures, démoussage, nettoyage de
+                gouttières et peinture extérieure. Intervention rapide à Cirières
+                et dans les communes voisines.
+              </p>
+
+              <div class="hero-actions">
+                <a href="services.html" class="btn-primary">Nos spécialités</a>
+                <a href="tel:0668498069" class="btn-ghost">
+                  Nous contacter
+                </a>
+              </div>
+
+              <p class="hero-note">
+                Déplacement et devis gratuits. Intervention possible 7j/7 en cas
+                d’urgence toiture (fuite, infiltration, tuiles envolées).
+              </p>
+            </div>
+
+            <!-- FORMULAIRE HERO -->
+            <div class="hero-form-card">
+              <h2>Devis et déplacement gratuits</h2>
+              <p>
+                Expliquez-nous votre projet de toiture, nous vous rappelons
+                rapidement pour un diagnostic et un devis détaillé.
+              </p>
+
+              <form action="#" method="post">
+                <div class="hero-form-group">
+                  <input
+                    type="text"
+                    name="nom"
+                    class="hero-form-input"
+                    placeholder="Votre nom"
+                    required
+                  />
+                </div>
+                <div class="hero-form-group">
+                  <input
+                    type="text"
+                    name="code_postal"
+                    class="hero-form-input"
+                    placeholder="Votre code postal"
+                    required
+                  />
+                </div>
+                <div class="hero-form-group">
+                  <input
+                    type="email"
+                    name="email"
+                    class="hero-form-input"
+                    placeholder="Votre email"
+                  />
+                </div>
+                <div class="hero-form-group">
+                  <input
+                    type="tel"
+                    name="telephone"
+                    class="hero-form-input"
+                    placeholder="Votre téléphone"
+                    required
+                  />
+                </div>
+                <div class="hero-form-group">
+                  <textarea
+                    name="message"
+                    class="hero-form-textarea"
+                    placeholder="Votre message"
+                  ></textarea>
+                </div>
+                <button type="submit" class="hero-form-submit">
+                  Envoyer ma demande
+                </button>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section>
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-text">
+              <h2>Couvreur à Cirières – Billy Couverture</h2>
+              <p>
+                Billy Couverture est spécialisée dans les travaux de toiture :
+                couverture, zinguerie, petites maçonneries de toit, nettoyage,
+                démoussage et peinture extérieure.
+              </p>
+              <p>
+                Nous intervenons sur les maisons individuelles, pavillons et
+                petits immeubles. Diagnostic précis, conseils techniques et
+                devis détaillé avant chaque chantier.
+              </p>
+              <p>
+                Notre objectif : assurer l’étanchéité de votre toiture,
+                améliorer l’isolation et redonner une vraie valeur à votre
+                maison.
+              </p>
+              <a href="tel:0668498069" class="btn-secondary">
+                Nous contacter
+              </a>
+            </div>
+            <div class="about-image-wrapper">
+              <img
+                src="https://ars-toiture.fr/wp-content/uploads/2025/01/couvreur-sur-toiture.jpg"
+                alt="Couvreur sur toiture en intervention"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section>
+        <div class="container">
+          <div class="section-shell">
+            <div class="section-tag">Découvrir</div>
+            <h2>Nos services de couverture à Cirières</h2>
+            <p>
+              Une offre complète pour protéger et valoriser votre toiture :
+              couverture, réparation, peinture de façade et nettoyage /
+              démoussage.
+            </p>
+
+            <div class="services-grid">
+              <article class="service-card">
+                <div class="service-pill">Couverture</div>
+                <h3>Pose, rénovation et réparation de toiture</h3>
+                <p>
+                  Travaux de couverture tuiles, ardoises ou bac acier.
+                  Réfection partielle ou complète, dans le respect des normes
+                  en vigueur.
+                </p>
+                <ul>
+                  <li>Réparation de fuites et infiltrations.</li>
+                  <li>Remplacement de tuiles cassées ou déplacées.</li>
+                  <li>Réfection de faîtage, rives, solins et noues.</li>
+                  <li>Étanchéité de toit plat ou faible pente.</li>
+                </ul>
+              </article>
+
+              <article class="service-card">
+                <div class="service-pill">Peinture</div>
+                <h3>Peinture de toiture et façades</h3>
+                <p>
+                  Protection et embellissement des façades, pignons, boiseries
+                  et parfois des tuiles avec des produits adaptés au support.
+                </p>
+                <ul>
+                  <li>Préparation des supports et petites reprises.</li>
+                  <li>Peinture de façades, pignons et appuis de fenêtres.</li>
+                  <li>Boiseries extérieures et dessous de toit.</li>
+                  <li>Conseils sur les teintes et finitions durables.</li>
+                </ul>
+              </article>
+
+              <article class="service-card">
+                <div class="service-pill">Nettoyage</div>
+                <h3>Nettoyage, démoussage et entretien</h3>
+                <p>
+                  Entretien complet pour prolonger la durée de vie de votre
+                  toiture et éviter les infiltrations liées à la mousse.
+                </p>
+                <ul>
+                  <li>Nettoyage adapté (basse ou haute pression).</li>
+                  <li>Démoussage et traitement anti-mousse.</li>
+                  <li>Hydrofuge coloré ou incolore.</li>
+                  <li>Nettoyage des gouttières et descentes.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DEMARCHES AVANT TRAVAUX -->
+      <section>
+        <div class="container">
+          <div class="demarches-section">
+            <div class="demarches-bg"></div>
+            <div class="demarches-inner">
+              <div class="demarches-card">
+                <h2>Avant des travaux de toiture : démarches possibles</h2>
+                <p>
+                  Selon les communes et la nature des travaux, une déclaration
+                  préalable ou un permis de construire peut être demandé.
+                </p>
+                <ul>
+                  <li>Réparation à l’identique : souvent sans formalités.</li>
+                  <li>
+                    Changement d’aspect (couleur, matériaux) : déclaration
+                    possible.
+                  </li>
+                  <li>
+                    Surélévation ou modification de la structure : permis de
+                    construire.
+                  </li>
+                </ul>
+                <p>
+                  Nous pouvons vous fournir les informations techniques
+                  nécessaires (photos, descriptif des matériaux) pour vos
+                  démarches auprès de la mairie.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- REALISATIONS -->
+      <section>
+        <div class="container">
+          <div class="realisations-header">
+            <div>
+              <h2>Nos dernières réalisations de toiture</h2>
+              <p>
+                Quelques exemples de chantiers de couverture, nettoyage de toit
+                et pose de fenêtres de toit réalisés par Billy Couverture.
+              </p>
+            </div>
+          </div>
+
+          <div class="realisations-grid">
+            <div class="realisations-item">
+              <img
+                src="https://www.artisan-couvreur-gonzalez.fr/thumb/84683-a80b5ff6-3a58-4fbe-84fb-53b7da52bc49-jpeg.jpeg"
+                alt="Travaux de couverture"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://www.artisan-couvreur-gonzalez.fr/thumb/84678-8cfb8398-24ce-4d0e-b154-c12d084ed172-jpeg.jpeg"
+                alt="Rénovation de toiture"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://www.max-toiture.fr/wp-content/uploads/2024/07/Casse-ancienne-toiture-a-Marseille-350x350.jpg"
+                alt="Dépose d'ancienne toiture"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://www.max-toiture.fr/wp-content/uploads/2024/07/Pose-des-everites-sur-nouvelle-toiture-a-Marseille-350x350.jpg"
+                alt="Pose de nouvelle toiture"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://www.max-toiture.fr/wp-content/uploads/2024/07/Fin-des-travaux-de-refection-de-toiture-a-Marseille-350x350.jpg"
+                alt="Toiture rénovée"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://www.max-toiture.fr/wp-content/uploads/2024/07/Renovation-charpente-a-Marseille.jpg"
+                alt="Rénovation de charpente"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://www.max-toiture.fr/wp-content/uploads/2024/07/Pose-charpente-sur-extension-de-maison-a-Marseille-1-1024x768.jpg"
+                alt="Charpente sur extension"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://www.max-toiture.fr/wp-content/uploads/2025/11/Renovation-et-entretien-de-toiture-a-Marseille.jpg"
+                alt="Entretien de toiture"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://www.max-toiture.fr/wp-content/uploads/2025/01/Isolation-Naturelle-en-Provence-Tradition-et-Ecologie-en-Harmonie-1024x585.jpg"
+                alt="Isolation et toiture"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://www.max-toiture.fr/wp-content/uploads/2024/11/Artisans-couvreurs-renovant-le-toit-dune-bastide-marseillaise-1024x585.jpg"
+                alt="Equipe de couvreurs"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://www.ed-ouest.fr/app/uploads/2022/04/banner-couverture-banner-732x510-c-default.webp"
+                alt="Chantier de couverture"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://www.ed-ouest.fr/app/uploads/2022/05/Pose-fenetre-de-toit-ED-Ouest-390x250-c-default.webp"
+                alt="Pose de fenêtre de toit"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://www.top-metiers.fr/wp-content/uploads/2015/08/1024px-00486_couvreur-e1658498221568.jpg"
+                alt="Couvreur sur toiture"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://www.couverture-simon.com/public/donnees/cms/sources/pages/img-presta-mobile-3.jpg"
+                alt="Nettoyage de toiture"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://www.objectif-emploi-orientation.fr/wp-content/uploads/2023/03/couvreur.jpg"
+                alt="Artisan couvreur"
+              />
+            </div>
+            <div class="realisations-item">
+              <img
+                src="https://img.batiweb.com/repo-images/article/45613/couvreurzingueursparis.jpg"
+                alt="Couvreur zingueur"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AVIS GOOGLE -->
+      <section>
+        <div class="container">
+          <div class="reviews-section">
+            <div class="reviews-header">
+              <h2>Ils nous ont fait confiance, pourquoi pas vous ?</h2>
+              <p>Basé sur de nombreux avis clients vérifiés sur Google.</p>
+            </div>
+
+            <div class="reviews-layout">
+              <aside class="reviews-score">
+                <h3>Excellent</h3>
+                <div class="score-value">5,0 / 5</div>
+                <div class="stars">★★★★★</div>
+                <p>Basé sur 90 avis Google.</p>
+                <img
+                  src="https://www.artisan-couvreur-gonzalez.fr/skins/default/images/img/logo_google.png"
+                  alt="Logo Google"
+                />
+              </aside>
+
+              <div>
+                <div class="reviews-cards">
+                  <article class="review-card">
+                    <div class="review-header">
+                      <div class="review-user">
+                        <div class="review-avatar">B</div>
+                        <div>
+                          <div class="review-name">Baptiste L.</div>
+                          <div class="review-date">Toiture rénovée</div>
+                        </div>
+                      </div>
+                      <div class="review-stars">★★★★★</div>
+                    </div>
+                    <p class="review-text">
+                      Excellent service, toiture refaite proprement et
+                      rapidement. Explications claires sur le chantier et le
+                      devis, je recommande Billy Couverture.
+                    </p>
+                  </article>
+
+                  <article class="review-card">
+                    <div class="review-header">
+                      <div class="review-user">
+                        <div class="review-avatar">O</div>
+                        <div>
+                          <div class="review-name">Orson T.</div>
+                          <div class="review-date">
+                            Réparation fuite toiture
+                          </div>
+                        </div>
+                      </div>
+                      <div class="review-stars">★★★★★</div>
+                    </div>
+                    <p class="review-text">
+                      Très professionnel, fuite de toit prise en charge le jour
+                      même. Travail sérieux et chantier laissé propre. Très bon
+                      contact.
+                    </p>
+                  </article>
+                </div>
+                <div class="reviews-cta">
+                  <a
+                    href="https://www.google.com"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn-google"
+                  >
+                    <img
+                      src="https://www.artisan-couvreur-gonzalez.fr/skins/default/images/img/logo_google.png"
+                      alt="Avis Google"
+                    />
+                    Voir tous nos avis Google
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MAP -->
+      <section>
+        <div class="container">
+          <div class="map-section">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2730.799696587218!2d-0.7200000000000001!3d46.857000000000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s66bis%20L%27Hermitage%2C%2079140%20Ciri%C3%A8res!5e0!3m2!1sfr!2sfr!4v1700000000000"
+              width="100%"
+              height="320"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-col">
+          <h3>Billy Couverture</h3>
+          <p>
+            Artisan couvreur à Cirières (79140) – travaux de toiture, peinture
+            et nettoyage de toit. Déplacement et devis gratuits.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Nos services</h3>
+          <ul class="footer-list">
+            <li>Couverture et rénovation de toiture</li>
+            <li>Peinture de toiture et façades</li>
+            <li>Nettoyage, démoussage &amp; traitement</li>
+            <li>Petite zinguerie et réparations urgentes</li>
+          </ul>
+        </div>
+        <div class="footer-col footer-phone">
+          <h3>Infos &amp; contact</h3>
+          <p>Adresse : 66bis L'Hermitage, 79140 Cirières</p>
+          <p>Tél. : <a href="tel:0668498069">06 68 49 80 69</a></p>
+          <p>Intervention 7j/7 selon urgence.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 Billy Couverture – Tous droits réservés.
+      </div>
+    </footer>
+
+    <!-- FLOATING BUTTONS -->
+    <a href="tel:0668498069" class="badge-google-floating">
+      <img
+        src="https://www.artisan-couvreur-gonzalez.fr/skins/default/images/img/logo_google.png"
+        alt="Google"
+      />
+      <span>Lire nos avis Google</span>
+    </a>
+
+    <a href="tel:0668498069" class="whatsapp-floating">
+      <img
+        src="https://static.whatsapp.net/rsrc.php/yZ/r/JvsnINJ2CZv.svg"
+        alt="WhatsApp"
+      />
+      Une question ?
+    </a>
+  </div>
+
+  <!-- ================= JS BURGER ================= -->
+  <script>
+    const burgerBtn = document.getElementById('burgerBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const closeMobile = document.getElementById('closeMobile');
+
+    burgerBtn.addEventListener('click', () => {
+      mobileMenu.style.display = "flex";
+    });
+
+    closeMobile.addEventListener('click', () => {
+      mobileMenu.style.display = "none";
+    });
+
+    mobileMenu.addEventListener('click', (e) => {
+      if (e.target === mobileMenu) mobileMenu.style.display = "none";
+    });
+  </script>
+</body>
+</html>

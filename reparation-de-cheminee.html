@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Réparation de cheminée – Billy Couverture Cirières (79140)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Billy Couverture à Cirières (79140) : réparation de cheminée, souche de toit, solins, fissures et étanchéité autour de la cheminée. Intervention rapide, devis et déplacement gratuits à Cirières et alentours."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg-main: #f4f6fb;
+      --bg-card: #ffffff;
+      --bg-accent: #edc6ad;
+      --bg-dark: #121826;
+      --primary: #ff6a2b;
+      --primary-soft: rgba(255, 106, 43, 0.18);
+      --accent: #ff9a62;
+      --text-main: #101827;
+      --text-muted: #6b7280;
+      --border-soft: #e5e7eb;
+      --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.12);
+      --radius-lg: 32px;
+      --radius-md: 20px;
+      --radius-pill: 999px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      background: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .page-wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    main {
+      flex: 1;
+    }
+
+    section {
+      margin: 72px 0;
+    }
+
+    /* ================= HEADER GLOBAL ================= */
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #ffffff;
+      border-bottom: 1px solid rgba(148,163,184,0.25);
+    }
+
+    .header-top {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+   /* Logo image harmonisé avec les autres pages */
+.brand-logo {
+  width: 72px;
+  height: 72px;
+  display: block;
+  object-fit: contain;
+}
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: #6b7280;
+    }
+
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .nav-link {
+      font-size: 14px;
+      color: #4b5563;
+      font-weight: 500;
+      position: relative;
+      white-space: nowrap;
+    }
+
+    .nav-link.active {
+      color: #0f172a;
+    }
+
+    .nav-link.active::after {
+      content:"";
+      width: 22px;
+      height: 2px;
+      background: var(--primary);
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      border-radius: 99px;
+    }
+
+    .badge-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      font-size: 13px;
+      border-radius: var(--radius-pill);
+      background: #ffffff;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      color: #0f172a;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.7),
+                  0 18px 45px rgba(15, 23, 42, 0.18);
+      cursor: pointer;
+      white-space: nowrap;
+      font-weight: 600;
+    }
+
+    .btn-primary {
+      padding: 10px 22px;
+      border-radius: var(--radius-pill);
+      border: none;
+      background: linear-gradient(135deg, var(--primary), #ff8533);
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+      box-shadow: 0 14px 30px rgba(255, 106, 43, 0.45);
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease,
+        filter 0.15s ease;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.03);
+      box-shadow: 0 20px 40px rgba(255, 106, 43, 0.55);
+    }
+
+    /* ===== BARRE DE SERVICES SOUS LE HEADER ===== */
+
+    .header-services-wrapper {
+      border-top: 1px solid rgba(148,163,184,0.2);
+      background: #ffffff;
+    }
+
+    .header-services {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 8px 24px 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 26px;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .service-link {
+      position: relative;
+      font-weight: 600;
+      color: #6b7280;
+      white-space: nowrap;
+    }
+
+    .service-link:hover {
+      color: #111827;
+    }
+
+    .service-link.active {
+      color: #111827;
+    }
+
+    .service-link.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 2px;
+      border-radius: 999px;
+      background: var(--primary);
+    }
+
+    /* ===== BURGER (MOBILE) ===== */
+
+    .burger-btn {
+      width: 40px;
+      height: 40px;
+      background: var(--primary);
+      border-radius: 50%;
+      border: none;
+      padding: 10px;
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+
+    .burger-btn span {
+      height: 2px;
+      background: #fff;
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .mobile-menu {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+      backdrop-filter: blur(6px);
+      display: none;
+      justify-content: center;
+      padding: 20px;
+      z-index: 200;
+    }
+
+    .mobile-menu-inner {
+      background: #fff;
+      width: 94%;
+      max-width: 380px;
+      padding: 28px 26px;
+      border-radius: 26px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+      animation: slideDown .25s ease-out;
+      position: relative;
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-10px); opacity: 0; }
+      to   { transform: translateY(0);     opacity: 1; }
+    }
+
+    .close-mobile {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      font-size: 22px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    .mobile-brand {
+      margin-bottom: 10px;
+    }
+
+    .mobile-nav {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .mobile-link {
+      font-size: 16px;
+      font-weight: 500;
+      color: #0f172a;
+    }
+
+    .mobile-link.active {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      color: var(--primary);
+    }
+
+    .mobile-nav-title {
+      margin-top: 16px;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #9ca3af;
+    }
+
+    .mobile-phone {
+      margin-top: 24px;
+      width: 100%;
+      justify-content: center;
+    }
+
+    .mobile-btn {
+      width: 100%;
+      margin-top: 14px;
+    }
+
+    /* ================= HERO ================= */
+
+    .hero {
+      position: relative;
+      color: #fff;
+      padding-top: 32px;
+      margin-top: 0;
+      border-radius: 0;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url("https://www.ed-ouest.fr/app/uploads/2022/04/banner-couverture-banner-732x510-c-default.webp")
+        center/cover no-repeat;
+      filter: brightness(0.55);
+      transform: scale(1.02);
+    }
+
+    .hero-overlay {
+      position: relative;
+      padding: 72px 24px 88px;
+    }
+
+    .hero-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+      gap: 40px;
+      align-items: flex-start;
+    }
+
+    .hero-content {
+      max-width: 640px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      font-size: 12px;
+      margin-bottom: 18px;
+      box-shadow: 0 14px 40px rgba(15, 23, 42, 0.9);
+      gap: 10px;
+    }
+
+    .hero-title {
+      font-size: 36px;
+      line-height: 1.08;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+
+    .hero-subtitle {
+      font-size: 15px;
+      color: rgba(241, 245, 249, 0.92);
+      margin-bottom: 26px;
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .btn-ghost {
+      padding: 10px 22px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      color: #f9fafb;
+      font-weight: 500;
+      font-size: 14px;
+      box-shadow: 0 14px 35px rgba(15, 23, 42, 0.7);
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(15, 23, 42, 0.9);
+      transform: translateY(-1px);
+    }
+
+    .hero-note {
+      font-size: 13px;
+      color: rgba(226, 232, 240, 0.95);
+    }
+
+    .hero-form-card {
+      background: rgba(255, 255, 255, 0.97);
+      border-radius: 26px;
+      padding: 24px 22px 22px;
+      box-shadow: 0 22px 60px rgba(15, 23, 42, 0.65);
+      color: #0f172a;
+      max-width: 360px;
+      margin-left: auto;
+    }
+
+    .hero-form-card h2 {
+      font-size: 18px;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .hero-form-card p {
+      font-size: 13px;
+      color: #6b7280;
+      margin-bottom: 16px;
+    }
+
+    .hero-form-group {
+      margin-bottom: 10px;
+    }
+
+    .hero-form-input,
+    .hero-form-textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 14px;
+      border: 1px solid #e5e7eb;
+      background: #f9fafb;
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .hero-form-textarea {
+      resize: vertical;
+      min-height: 90px;
+    }
+
+    .hero-form-input:focus,
+    .hero-form-textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 1px var(--primary-soft);
+      background: #ffffff;
+    }
+
+    .hero-form-submit {
+      margin-top: 8px;
+      width: 100%;
+      border: none;
+      border-radius: 999px;
+      padding: 12px 18px;
+      background: linear-gradient(135deg, var(--primary), #ff8533);
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      box-shadow: 0 16px 40px rgba(255, 106, 43, 0.6);
+    }
+
+    .hero-form-submit:hover {
+      filter: brightness(1.03);
+      box-shadow: 0 20px 48px rgba(255, 106, 43, 0.7);
+    }
+
+    /* ================= CONTENT ================= */
+
+    .section-narrow {
+      margin: 60px 0;
+    }
+
+    .two-cols {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 32px;
+      align-items: flex-start;
+    }
+
+    .section-eyebrow {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #f97316;
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .section-text {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .checklist {
+      list-style: none;
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    .checklist li {
+      position: relative;
+      padding-left: 20px;
+    }
+
+    .checklist li::before {
+      content: "•";
+      position: absolute;
+      left: 6px;
+      top: 0;
+      color: var(--primary);
+      font-weight: 900;
+    }
+
+    .photo-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 18px 18px 14px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .photo-card img {
+      border-radius: 18px;
+      box-shadow: 0 16px 36px rgba(15,23,42,0.22);
+      margin-bottom: 10px;
+    }
+
+    .photo-card small {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .section-steps {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px 28px;
+      box-shadow: var(--shadow-soft);
+      margin-top: 20px;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .step-card {
+      border-radius: 18px;
+      padding: 14px 14px 12px;
+      background: #f9fafb;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      font-size: 13px;
+    }
+
+    .step-badge {
+      display: inline-flex;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(255, 106, 43, 0.08);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .step-title {
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .header-services-wrapper {
+  display: none;
+}
+.hero-eyebrow {
+  color: #ffffff; /* texte de la bulle en blanc */
+}
+
+.hero-eyebrow span {
+  color: #ffffff; /* au cas où, force aussi les <span> en blanc */
+}
+.hero-eyebrow {
+  color: #ffffff;          /* texte en blanc */
+  margin-top: -44px;       /* remonte la bulle */
+}
+
+.hero-eyebrow span {
+  color: #ffffff;          /* au cas où */
+}
+
+.hero-eyebrow {
+  margin-top: -40px;
+  position: relative;
+  z-index: 10;
+}
+
+
+    .zone-section {
+      background: var(--bg-accent);
+      border-radius: var(--radius-lg);
+      padding: 30px 28px 26px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .zone-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .chip {
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      font-size: 12px;
+    }
+
+    .cta-band {
+      margin-top: 60px;
+      background: radial-gradient(circle at top, #ffe3da, #f4f6fb);
+      padding: 32px 24px 30px;
+      text-align: center;
+      border-radius: 32px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .cta-band h2 {
+      font-size: 20px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .cta-band .cta-phone {
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .cta-band p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .btn-cta {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, var(--primary), #ff8533);
+      color: #ffffff;
+      font-weight: 600;
+      box-shadow: 0 18px 40px rgba(255, 106, 43, 0.5);
+    }
+
+    /* ================= MAP + FOOTER ================= */
+
+    .map-section {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+    }
+
+    .map-section iframe {
+      border: 0;
+      width: 100%;
+      height: 320px;
+      display: block;
+    }
+
+    footer {
+      margin-top: 32px;
+      background: #111827;
+      color: #e5e7eb;
+    }
+
+    .footer-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 26px 24px 22px;
+      display: flex;
+      justify-content: space-between;
+      gap: 32px;
+      font-size: 13px;
+      flex-wrap: wrap;
+    }
+
+    .footer-col h3 {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .footer-col p {
+      color: #9ca3af;
+    }
+
+    .footer-list {
+      list-style: none;
+    }
+
+    .footer-list li + li {
+      margin-top: 4px;
+    }
+
+    .footer-phone a {
+      font-weight: 600;
+      color: #f9fafb;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(55, 65, 81, 0.9);
+      padding: 10px 24px 12px;
+      font-size: 12px;
+      color: #6b7280;
+      text-align: center;
+    }
+
+    /* ================= FLOATING BUTTONS ================= */
+
+    .badge-google-floating {
+      position: fixed;
+      left: 22px;
+      bottom: 22px;
+      z-index: 40;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: var(--radius-pill);
+      background: #ffffff;
+      border: 1px solid rgba(148, 163, 184, 0.55);
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.25);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .badge-google-floating img {
+      width: 22px;
+      height: 22px;
+    }
+
+    .badge-google-floating span {
+      color: #111827;
+    }
+
+    .whatsapp-floating {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 40;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      background: #22c55e;
+      box-shadow: 0 20px 40px rgba(16, 185, 129, 0.7);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .whatsapp-floating img {
+      width: 20px;
+      height: 20px;
+      filter: invert(1);
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media (max-width: 960px) {
+      .nav-desktop {
+        display: none;
+      }
+      .burger-btn {
+        display: flex;
+      }
+
+      .header-top {
+        padding: 10px 16px;
+      }
+
+      .header-services {
+        padding: 8px 16px 10px;
+        font-size: 10px;
+        letter-spacing: 0.12em;
+        gap: 6px 18px;
+      }
+
+      .hero-overlay {
+        padding: 56px 24px 64px;
+      }
+
+      .hero-layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-form-card {
+        margin: 28px 0 0;
+        max-width: 100%;
+      }
+
+      .two-cols {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .steps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 720px) {
+      body {
+        background: #ffffff;
+      }
+
+      .hero-bg {
+        display: none;
+      }
+
+      .hero {
+        background: #ffffff;
+        color: #0f172a;
+      }
+
+      .hero-title {
+        font-size: 28px;
+      }
+
+      .hero-subtitle,
+      .hero-note {
+        color: #4b5563;
+      }
+
+      .steps-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .badge-google-floating,
+      .whatsapp-floating {
+        display: none;
+      }
+
+      /* Par défaut : visible sur desktop */
+.header-services-wrapper {
+  display: block;
+}
+
+/* Caché uniquement sur mobile */
+@media (max-width: 720px) {
+  .header-services-wrapper {
+    display: none;
+  }
+}
+.hero-eyebrow {
+  color: #ffffff;               /* texte blanc */
+  transform: translateY(-24px); /* remonte la bulle */
+}
+
+.hero-eyebrow span {
+  color: #ffffff;
+}
+
+
+      section {
+        margin: 56px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- ================ HEADER COMPLET ================ -->
+    <header class="header">
+      <div class="header-top">
+        <div class="brand">
+          <img
+  class="brand-logo"
+  src="https://cdn.prod.website-files.com/693834d8ec22caf2058b0f31/69397f1052928140773024f9_ChatGPT%20Image%2010%20de%CC%81c.%202025%2C%2015_08_03.png"
+  alt="Logo Billy Couverture"
+/>
+          <div class="brand-text">
+            <span class="brand-title">BILLY COUVERTURE</span>
+            <span class="brand-sub">Cirières et alentours</span>
+          </div>
+        </div>
+
+        <!-- NAV DESKTOP : ACCUEIL + CONTACT + BOUTONS -->
+        <nav class="nav-desktop">
+          <a href="index.html" class="nav-link">Accueil</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+
+          <a href="tel:0668498069" class="badge-phone">
+            Devis rapide
+          </a>
+
+          <a href="tel:0668498069" class="btn-primary">
+            Demander un devis
+          </a>
+        </nav>
+
+        <!-- BURGER MOBILE -->
+        <button class="burger-btn" id="burgerBtn">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <!-- BARRE DE SERVICES SOUS LE HEADER -->
+      <div class="header-services-wrapper">
+        <div class="header-services">
+          <a href="nettoyage-et-traitement-hydrofuge-de-toiture.html" class="service-link">
+            Nettoyage & traitement hydrofuge
+          </a>
+          <a href="peinture-et-ravalement-murs-exterieurs.html" class="service-link">
+            Peinture et ravalement murs extérieurs
+          </a>
+          <a href="recherche-de-fuite-de-toiture.html" class="service-link">
+            Recherche de fuite de toiture
+          </a>
+          <a href="reparation-de-cheminee.html" class="service-link active">
+            Réparation de cheminée
+          </a>
+          <a href="ramonage-de-cheminee-par-le-toit.html" class="service-link">
+            Ramonage de cheminée par le toit
+          </a>
+        </div>
+      </div>
+
+      <!-- MENU MOBILE -->
+      <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+          <button class="close-mobile" id="closeMobile">✕</button>
+
+          <div class="brand mobile-brand">
+            <img
+  class="brand-logo"
+  src="https://cdn.prod.website-files.com/693834d8ec22caf2058b0f31/69397f1052928140773024f9_ChatGPT%20Image%2010%20de%CC%81c.%202025%2C%2015_08_03.png"
+  alt="Logo Billy Couverture"
+/>
+            <div class="brand-text">
+              <span class="brand-title">BILLY COUVERTURE</span>
+              <span class="brand-sub">Cirières et alentours</span>
+            </div>
+          </div>
+
+          <nav class="mobile-nav">
+            <a href="index.html" class="mobile-link">Accueil</a>
+            <a href="contact.html" class="mobile-link">Contact</a>
+
+            <div class="mobile-nav-title">Nos services</div>
+            <a href="nettoyage-et-traitement-hydrofuge-de-toiture.html" class="mobile-link">
+              Nettoyage & traitement hydrofuge
+            </a>
+            <a href="peinture-et-ravalement-murs-exterieurs.html" class="mobile-link">
+              Peinture et ravalement murs extérieurs
+            </a>
+            <a href="recherche-de-fuite-de-toiture.html" class="mobile-link">
+              Recherche de fuite de toiture
+            </a>
+            <a href="reparation-de-cheminee.html" class="mobile-link active">
+              Réparation de cheminée
+            </a>
+            <a href="ramonage-de-cheminee-par-le-toit.html" class="mobile-link">
+              Ramonage de cheminée par le toit
+            </a>
+          </nav>
+
+          <a href="tel:0668498069" class="badge-phone mobile-phone">
+            Devis rapide
+          </a>
+
+          <a href="tel:0668498069" class="btn-primary mobile-btn">
+            Demander un devis
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+    <main>
+
+      <!-- HERO RÉPARATION CHEMINÉE -->
+      <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-overlay">
+          <div class="hero-layout">
+
+            <div class="hero-content">
+              <div class="hero-eyebrow">
+                <span>Réparation de cheminée – Cirières (79)</span>
+                <span>Souche, solins, joints et étanchéité</span>
+              </div>
+
+              <h1 class="hero-title">
+                Réparation de cheminée<br />
+                et souche de toit à Cirières
+              </h1>
+
+              <p class="hero-subtitle">
+                Fissures sur la souche de cheminée, joints abîmés, solins
+                décollés ou infiltration au pied de la cheminée&nbsp;? Billy
+                Couverture intervient rapidement pour sécuriser et remettre
+                votre cheminée en bon état sur Cirières et les environs.
+              </p>
+
+              <div class="hero-actions">
+                <a href="tel:0668498069" class="btn-primary">Appeler un couvreur</a>
+                <a href="#formulaire" class="btn-ghost">
+                  Demander un devis cheminée
+                </a>
+              </div>
+
+              <p class="hero-note">
+                Intervention sur toiture tuiles, ardoises ou bac acier. Devis et
+                déplacement gratuits autour de Cirières, Bressuire, Mauléon,
+                Cerizay et communes voisines.
+              </p>
+            </div>
+
+            <!-- FORMULAIRE HERO -->
+            <div class="hero-form-card" id="formulaire">
+              <h2>Un problème au niveau de votre cheminée&nbsp;?</h2>
+              <p>
+                Décrivez-nous votre souci (fissure, infiltration, souche qui se dégrade…),
+                nous vous rappelons rapidement pour un diagnostic et un devis précis.
+              </p>
+
+              <form action="#" method="post">
+                <div class="hero-form-group">
+                  <input
+                    type="text"
+                    name="nom"
+                    class="hero-form-input"
+                    placeholder="Votre nom"
+                    required
+                  />
+                </div>
+                <div class="hero-form-group">
+                  <input
+                    type="text"
+                    name="code_postal"
+                    class="hero-form-input"
+                    placeholder="Votre code postal"
+                    required
+                  />
+                </div>
+                <div class="hero-form-group">
+                  <input
+                    type="email"
+                    name="email"
+                    class="hero-form-input"
+                    placeholder="Votre email"
+                  />
+                </div>
+                <div class="hero-form-group">
+                  <input
+                    type="tel"
+                    name="telephone"
+                    class="hero-form-input"
+                    placeholder="Votre téléphone"
+                    required
+                  />
+                </div>
+                <div class="hero-form-group">
+                  <textarea
+                    name="message"
+                    class="hero-form-textarea"
+                    placeholder="Expliquez votre problème (fuite, fissure, chute d'enduit, etc.)"
+                  ></textarea>
+                </div>
+                <button type="submit" class="hero-form-submit">
+                  Envoyer ma demande de devis
+                </button>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- POURQUOI RÉPARER SA CHEMINÉE -->
+      <section class="section-narrow">
+        <div class="container two-cols">
+          <div>
+            <div class="section-eyebrow">Pourquoi intervenir sur la cheminée&nbsp;?</div>
+            <h2 class="section-title">
+              Une cheminée abîmée peut créer des infiltrations et fragiliser votre toiture
+            </h2>
+            <p class="section-text">
+              La souche de cheminée est un point sensible du toit. Avec le temps, les
+              joints se fissurent, l'enduit se décolle, les briques se dégradent et les
+              solins perdent leur étanchéité. Résultat&nbsp;: l'eau s'infiltre au niveau
+              de la cheminée et peut abîmer la charpente ou les plafonds.
+            </p>
+            <p class="section-text">
+              Une réparation rapide et adaptée permet d'éviter des dégâts plus importants
+              et de rallonger la durée de vie de votre toiture.
+            </p>
+            <ul class="checklist">
+              <li>Suppression des infiltrations liées à la cheminée.</li>
+              <li>Protection de la charpente, de l'isolation et des plafonds.</li>
+              <li>Remise en état esthétique de la souche vue depuis la rue.</li>
+              <li>Amélioration du tirage si besoin (hauteur / chapeau).</li>
+              <li>Préparation idéale avant un ramonage ou une mise aux normes.</li>
+            </ul>
+          </div>
+
+          <div class="photo-card">
+            <img
+              src="https://www.couverture-simon.com/public/donnees/cms/sources/pages/img-presta-mobile-3.jpg"
+              alt="Réparation de souche de cheminée sur toiture"
+            />
+            <small>
+              Réfection de souche de cheminée, reprise des joints et des solins pour
+              stopper les infiltrations au pied de la cheminée.
+            </small>
+          </div>
+        </div>
+      </section>
+
+      <!-- TYPES D'INTERVENTIONS SUR CHEMINÉE -->
+      <section class="section-narrow">
+        <div class="container">
+          <div class="section-steps">
+            <div class="section-eyebrow">Nos interventions</div>
+            <h2 class="section-title">
+              Ce que nous pouvons faire sur votre cheminée de toit
+            </h2>
+            <p class="section-text">
+              Nous intervenons sur tout type de cheminée maçonnée pour sécuriser, réparer
+              et rendre à nouveau étanche la jonction entre la toiture et la souche.
+            </p>
+            <div class="steps-grid">
+              <div class="step-card">
+                <div class="step-badge">Souche & maçonnerie</div>
+                <div class="step-title">Réparation des fissures</div>
+                <p>
+                  Reprise d'enduit, rebouchage des fissures, remplacement de briques
+                  détériorées, consolidation de la souche si elle se dégrade.
+                </p>
+              </div>
+              <div class="step-card">
+                <div class="step-badge">Solins</div>
+                <div class="step-title">Étanchéité autour de la cheminée</div>
+                <p>
+                  Réfection ou remplacement des solins (zinc, plomb, mortier) au pied de
+                  la cheminée pour éviter les entrées d'eau.
+                </p>
+              </div>
+              <div class="step-card">
+                <div class="step-badge">Sécurité</div>
+                <div class="step-title">Chapeau & tirage</div>
+                <p>
+                  Pose ou remplacement de chapeau de cheminée, vérification de la hauteur
+                  et du tirage en lien avec votre conduit.
+                </p>
+              </div>
+              <div class="step-card">
+                <div class="step-badge">Finitions</div>
+                <div class="step-title">Protection & aspect</div>
+                <p>
+                  Finition de la souche (enduit, peinture adaptée, hydrofuge) pour protéger
+                  la maçonnerie et améliorer l'esthétique de votre toiture.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ZONE D'INTERVENTION -->
+      <section class="section-narrow">
+        <div class="container">
+          <div class="zone-section">
+            <div class="section-eyebrow">Zone d’intervention</div>
+            <h2 class="section-title">
+              Réparation de cheminée sur toiture dans le secteur de Cirières
+            </h2>
+            <p class="section-text">
+              Basés à Cirières (79140), nous intervenons pour la réparation de
+              cheminées, souches et solins sur les maisons individuelles, pavillons
+              et petits immeubles du secteur.
+            </p>
+            <div class="zone-chips">
+              <span class="chip">Cirières</span>
+              <span class="chip">Bressuire</span>
+              <span class="chip">Mauléon</span>
+              <span class="chip">Cerizay</span>
+              <span class="chip">Argentonnay</span>
+              <span class="chip">Communes voisines…</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA FINALE -->
+      <section class="section-narrow">
+        <div class="container">
+          <div class="cta-band">
+            <h2>BILLY COUVERTURE</h2>
+            <div class="cta-phone">06 68 49 80 69</div>
+            <p>
+              Infiltration au pied de la cheminée, souche fissurée ou joints qui
+              s'effritent&nbsp;? Contactez-nous pour un diagnostic toiture et cheminée
+              directement sur place, devis gratuit à la clé.
+            </p>
+            <a href="tel:0668498069" class="btn-cta">
+              Parler à un couvreur pour ma cheminée
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- MAP -->
+      <section>
+        <div class="container">
+          <div class="map-section">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2730.799696587218!2d-0.7200000000000001!3d46.857000000000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s66bis%20L%27Hermitage%2C%2079140%20Ciri%C3%A8res!5e0!3m2!1sfr!2sfr!4v1700000000000"
+              width="100%"
+              height="320"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-col">
+          <h3>Billy Couverture</h3>
+          <p>
+            Artisan couvreur à Cirières (79140) – travaux de toiture, réparation
+            de cheminée, peinture et nettoyage de toit. Déplacement et devis gratuits.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Nos services</h3>
+          <ul class="footer-list">
+            <li>Couverture et rénovation de toiture</li>
+            <li>Réparation de cheminée & solins</li>
+            <li>Peinture de toiture et façades</li>
+            <li>Nettoyage, démoussage &amp; traitement</li>
+          </ul>
+        </div>
+        <div class="footer-col footer-phone">
+          <h3>Infos &amp; contact</h3>
+          <p>Adresse : 66bis L'Hermitage, 79140 Cirières</p>
+          <p>Tél. : <a href="tel:0668498069">06 68 49 80 69</a></p>
+          <p>Intervention 7j/7 selon urgence.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 Billy Couverture – Tous droits réservés.
+      </div>
+    </footer>
+
+    <!-- FLOATING BUTTONS -->
+    <a href="tel:0668498069" class="badge-google-floating">
+      <img
+        src="https://www.artisan-couvreur-gonzalez.fr/skins/default/images/img/logo_google.png"
+        alt="Google"
+      />
+      <span>Lire nos avis Google</span>
+    </a>
+
+    <a href="tel:0668498069" class="whatsapp-floating">
+      <img
+        src="https://static.whatsapp.net/rsrc.php/yZ/r/JvsnINJ2CZv.svg"
+        alt="WhatsApp"
+      />
+      Une question ?
+    </a>
+  </div>
+
+  <!-- ================= JS BURGER ================= -->
+  <script>
+    const burgerBtn = document.getElementById('burgerBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const closeMobile = document.getElementById('closeMobile');
+
+    burgerBtn.addEventListener('click', () => {
+      mobileMenu.style.display = "flex";
+    });
+
+    closeMobile.addEventListener('click', () => {
+      mobileMenu.style.display = "none";
+    });
+
+    mobileMenu.addEventListener('click', (e) => {
+      if (e.target === mobileMenu) mobileMenu.style.display = "none";
+    });
+  </script>
+</body>
+</html>
