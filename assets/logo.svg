@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" role="img" aria-label="EF Couverture">
+  <g transform="translate(4 8)">
+    <path d="M0 28 L24 6 L48 28 L42 28 L42 48 L6 48 L6 28 Z" fill="#dc2626"/>
+    <path d="M6 28 L24 13 L42 28 L42 32 L24 19 L6 32 Z" fill="#1e3a8a"/>
+    <rect x="20" y="34" width="8" height="14" fill="#1e3a8a"/>
+  </g>
+  <g font-family="Montserrat, Arial, sans-serif" font-weight="800">
+    <text x="64" y="30" font-size="20" fill="#1e3a8a" letter-spacing="1">EF</text>
+    <text x="96" y="30" font-size="20" fill="#dc2626" letter-spacing="1">COUVERTURE</text>
+    <text x="64" y="48" font-size="9" fill="#1e3a8a" font-weight="600" letter-spacing="3">COUVREUR · CHARPENTE · ZINGUERIE</text>
+  </g>
+</svg>

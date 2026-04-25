@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Toiture en tuiles">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#3b5fc4"/>
+    </linearGradient>
+    <pattern id="tiles" x="0" y="0" width="80" height="40" patternUnits="userSpaceOnUse">
+      <rect width="80" height="40" fill="#9b2f2a"/>
+      <path d="M0 0 Q20 12 40 0 Q60 12 80 0" stroke="#7a201c" stroke-width="2" fill="none"/>
+      <path d="M0 20 Q20 32 40 20 Q60 32 80 20" stroke="#7a201c" stroke-width="2" fill="none"/>
+      <path d="M-40 20 Q-20 32 0 20 Q20 32 40 20" stroke="#7a201c" stroke-width="2" fill="none"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <polygon points="0,900 800,250 1600,900" fill="url(#tiles)"/>
+  <polygon points="0,900 800,250 1600,900" fill="#000" opacity="0.15"/>
+  <rect x="780" y="240" width="40" height="120" fill="#374151"/>
+  <rect x="775" y="232" width="50" height="14" fill="#1f2937"/>
+</svg>
